@@ -1,0 +1,29 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# MPI/OpenMP executables
+weather_serial
+weather_openmp
+weather_mpi
+weather_hybrid
+
+# Build folders
+build/
+bin/
+
+# VS Code
+.vscode/
+
+# Linux temporary files
+*~
+*.swp
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
