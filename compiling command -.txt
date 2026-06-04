@@ -1,0 +1,15 @@
+compiling command :-
+
+1.serial.c
+--->>>gcc -O3 serial.c -o serial_output
+--->>>./serial_output
+2.openmp.c
+--->>>gcc -O3 -fopenmp openmp.c -o openmp_output
+--->>>./openmp_output
+3.mpi.c
+--->>>module load openmpi/4.1.1
+--->>>mpicc -O3 -std=c99 mpi.c -o mpi_output
+--->>>mpirun -np 4 ./mpi_output
+4.hybrid.c
+--->>>mpicc -O3 -fopenmp -std=c99 hybrid.c -o hybrid_output
+--->>>mpirun -np 4 ./hybrid_output
