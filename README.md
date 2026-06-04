@@ -12,7 +12,7 @@ A High Performance Computing (HPC) project that analyzes large-scale weather dat
 
 ## Project Overview
 
-This project processes weather datasets and compares different parallel computing models for performance analysis.
+A High Performance Computing (HPC) project that processes large-scale weather datasets using Serial, OpenMP, MPI, and Hybrid MPI + OpenMP implementations. The project evaluates performance, scalability, and speedup achieved through parallel computing techniques, reducing execution time from 230.22 seconds (Serial) to 8.51 seconds (Hybrid).
 
 The implementation includes:
 
@@ -105,7 +105,13 @@ weather-forecasting-openmp-mpi/
 │   ├── accuracy_comparison_graph.png
 │   └── execution_speed_graph.png
 │
+├── docs/
+│   ├── project-presentation.pptx
+│   ├── project-report.pdf
+│   └── compilation-commands.txt
+
 ├── README.md
+├── LICENSE
 └── .gitignore
 ```
 
@@ -216,6 +222,12 @@ mpirun -np 2 ./weather_hybrid
 | MPI | 29.85 |
 | Hybrid MPI + OpenMP | 8.51 |
 
+### Performance Improvement
+
+- OpenMP achieved approximately **14.88x speedup** over Serial execution.
+- MPI achieved approximately **7.71x speedup** over Serial execution.
+- Hybrid MPI + OpenMP achieved approximately **27.05x speedup** over Serial execution.
+
 ### Observations
 
 - OpenMP significantly reduced execution time using multi-threading.
@@ -288,6 +300,14 @@ Through this project, I gained practical experience in:
 
 ---
 
+## Documentation
+
+- Project Presentation: `docs/project-presentation.pptx`
+- Project Report: `docs/project-report.pdf`
+- Compilation Commands: `docs/compilation-commands.txt`
+
+---
+
 ## Future Enhancements
 
 - Real-Time Weather Data Processing
@@ -309,4 +329,4 @@ GitHub: https://github.com/Asha21697
 
 ## License
 
-This project is intended for educational and learning purposes.
+This project is licensed under the MIT License.
